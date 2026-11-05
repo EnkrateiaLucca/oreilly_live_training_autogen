@@ -10,7 +10,7 @@ pandas
 beautifulsoup4
 python-dotenv
 yfinance
-mcp
+mcp>=1.30,<2
 autogenstudio
 aiohttp
 numpy
