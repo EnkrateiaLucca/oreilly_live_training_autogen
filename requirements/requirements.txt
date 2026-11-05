@@ -57,7 +57,7 @@ build==1.3.0
     # via chromadb
 cachetools==5.5.2
     # via google-auth
-certifi==2025.8.3
+certifi==2026.10.23
     # via
     #   curl-cffi
     #   httpcore
